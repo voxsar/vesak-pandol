@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'Space Grotesk', sans-serif;
+  color: #f8f7ff;
+  background:
+    radial-gradient(circle at 10% 10%, rgba(65, 230, 255, 0.12), transparent 22%),
+    radial-gradient(circle at 85% 12%, rgba(245, 86, 255, 0.15), transparent 24%),
+    radial-gradient(circle at 50% 100%, rgba(255, 204, 77, 0.12), transparent 28%),
+    #050816;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html,
+body,
+#root {
+  min-width: 320px;
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+.glass-panel {
+  @apply border border-white/10 bg-white/[0.05] backdrop-blur-xl shadow-glass;
+  background-image:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.02)),
+    linear-gradient(135deg, rgba(65, 230, 255, 0.08), transparent 40%),
+    linear-gradient(225deg, rgba(245, 86, 255, 0.06), transparent 40%);
+}
+
+.panel-heading {
+  @apply font-display text-[11px] uppercase tracking-[0.35em] text-white/80;
+}
+
+.neon-button {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl border border-white/10 bg-white/[0.04] px-3 py-2 text-sm text-white/80 transition duration-200 hover:border-cyan/50 hover:text-white;
+}
+
+.neon-button-active {
+  @apply border-cyan/60 bg-cyan/15 text-white shadow-neon;
+}
+
+.grid-overlay {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.timeline-grid {
+  background-image:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(65, 230, 255, 0.12) 1px, transparent 1px);
+  background-size: 32px 100%, 128px 100%;
+}
+
+.scrollbar-thin {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.22) transparent;
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.18);
+  border: 2px solid transparent;
+  border-radius: 999px;
+  background-clip: padding-box;
+}
+
+.input-shell {
+  @apply rounded-xl border border-white/10 bg-black/20 px-3 py-2 text-sm text-white outline-none transition focus:border-cyan/60;
+}
+
+.stat-card {
+  @apply rounded-2xl border border-white/10 bg-black/30 px-4 py-3 backdrop-blur-md;
+}
+
+.diamond {
+  clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+}
